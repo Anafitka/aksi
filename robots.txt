@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anafitka.github.io/aksi/sitemap.xml

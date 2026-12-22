@@ -1,0 +1,15 @@
+# AKSI
+
+> Digital design studio and AI search engineering (GEO + CRO) for indie SaaS, AI, B2B Cloud, and Web3 software teams.
+
+## Services & Pricing (USD)
+- GEO and CRO Fix Pack: $49 one-time, 24-hour delivery (HTML audit scorecard, rewritten hero copy, custom /llms.txt, validated JSON-LD, 15-minute install guide, zero repo access needed).
+- Flagship 3D Website Rebuild: $350 to $900, 72-hour delivery (custom art direction, real-time 60fps WebGL 3D centerpiece, interactive modules, clean static code, complete AI-search markup).
+
+## Proof
+- RustForge (Show HN): 5 verified HTML and GEO fixes shipped by the founder within 30 minutes of our first email (SSR H1, /llms.txt, 5 JSON-LD schemas, sitemap.xml, og:image).
+
+## Settlement & Contact
+- Email: oljobaevsayan@gmail.com
+- Settlement: USDC (Base or Solana), USDT TRC-20, SWIFT USD wire transfer
+- Website: https://anafitka.github.io/aksi/
