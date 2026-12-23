@@ -1,4 +1,4 @@
-/* AKSI US Studio Motion v12: Pure English / USD Sprint Estimator + 6 Startup Verticals + GSAP Choreography */
+/* AKSI US Studio Motion v13: Pure English / USD Sprint Estimator + 6 Startup Verticals + GSAP Choreography */
 (() => {
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const hasGsap = typeof window.gsap !== "undefined";
@@ -153,6 +153,8 @@
     if (cta) {
       cta.textContent = data.cta;
       cta.setAttribute("href", `mailto:oljobaevsayan@gmail.com?subject=${encodeURIComponent(data.subj)}`);
+      cta.dataset.briefSubject = data.subj;
+      cta.dataset.briefGoal = `${data.kicker}: ${data.heading} (${data.price})`;
     }
 
     if (animate && hasGsap && !reduced) {
@@ -221,8 +223,11 @@
     const target = PRICES[selectedTier][selectedDepth];
     if (ctaBtn) {
       const subj = `AKSI Estimate: ${TIER_LABELS[selectedTier]} + ${DEPTH_LABELS[selectedDepth]} ($${target})`;
-      const body = `My Website URL: \nSelected scope: ${TIER_LABELS[selectedTier]} / ${DEPTH_LABELS[selectedDepth]} ($${target})`;
+      const scope = `${TIER_LABELS[selectedTier]} / ${DEPTH_LABELS[selectedDepth]} ($${target})`;
+      const body = `My Website URL: \nSelected scope: ${scope}`;
       ctaBtn.setAttribute("href", `mailto:oljobaevsayan@gmail.com?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`);
+      ctaBtn.dataset.briefSubject = subj;
+      ctaBtn.dataset.briefGoal = scope;
     }
     if (timeOut) {
       timeOut.textContent = TIMES[selectedTier];
@@ -311,6 +316,7 @@
     }
     if (hasGsap && window.matchMedia("(pointer: fine)").matches) {
       document.querySelectorAll(".btn").forEach((btn) => {
+        if (btn.closest(".brief-drawer")) return;
         btn.addEventListener("pointermove", (e) => {
           const r = btn.getBoundingClientRect();
           window.gsap.to(btn, { x: ((e.clientX - r.left) / r.width - 0.5) * 14, y: ((e.clientY - r.top) / r.height - 0.5) * 10, duration: 0.25, ease: "power2.out" });
